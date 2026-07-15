@@ -1,0 +1,146 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #6B0F1A;
+  --color-secondary: #8E2430;
+  --color-accent: #A61E3A;
+  --color-rose: #C75C6C;
+  --color-highlight: #EBC9CF;
+  
+  --radius-xl: 1rem;
+  --radius-2xl: 1.25rem;
+}
+
+@layer base {
+  :root {
+    /* LIGHT THEME */
+    --background: #F8F8FA;
+    --foreground: #4A1F27; 
+    
+    --card: #FFFFFF;
+    --card-foreground: #4A1F27;
+    
+    --popover: #FFFFFF;
+    --popover-foreground: #4A1F27;
+    
+    --primary: #6B0F1A; 
+    --primary-hover: #A61E3A;
+    --primary-foreground: #FFFFFF;
+    
+    --secondary: #FAF2F3; 
+    --secondary-foreground: #6F4A54;
+    
+    --accent: #A61E3A; 
+    --accent-foreground: #FFFFFF;
+    
+    --muted: #FFF8F8;
+    --muted-foreground: #8A6872; 
+    
+    --destructive: #C75C6C;
+    --destructive-foreground: #FFFFFF;
+    
+    --border: #E7D3D7; 
+    --input: #FFFFFF;
+    --input-border: #D8B8C0;
+    --ring: rgba(166,30,58,0.18); 
+    
+    --radius: 0.75rem;
+
+    /* Modal Specific Colors */
+    --modal-bg: #FDF8F8;
+    --modal-surface: #FAF2F3;
+    --modal-section: #FFF8F8;
+    --modal-border: #E7D3D7;
+    --modal-heading: #5A1220;
+    --modal-label: #651828;
+    --modal-placeholder: #9C7B84;
+    --modal-input-hover: #A61E3A;
+    --modal-input-focus: #8E2430;
+  }
+
+  .dark {
+    /* DARK THEME */
+    --background: #1A1517; 
+    --foreground: #F7F2F3; 
+    
+    --card: #241B1E; 
+    --card-foreground: #F7F2F3;
+    
+    --popover: #2B1F23;
+    --popover-foreground: #F7F2F3;
+    
+    --primary: #8E2430; 
+    --primary-hover: #A61E3A;
+    --primary-foreground: #FFFFFF;
+    
+    --secondary: #2B1F23; 
+    --secondary-foreground: #E0D4D8;
+    
+    --muted: #241B1E;
+    --muted-foreground: #C7B4BA; 
+    
+    --accent: #A61E3A; 
+    --accent-foreground: #FFFFFF;
+    
+    --destructive: #C75C6C;
+    --destructive-foreground: #FFFFFF;
+    
+    --border: #4D3138;
+    --input: #35262C;
+    --input-border: #4D3138;
+    --ring: rgba(166,30,58,0.3);
+
+    /* Modal Specific Colors */
+    --modal-bg: #2B1F23;
+    --modal-surface: #1A1517;
+    --modal-section: #241B1E;
+    --modal-border: #4D3138;
+    --modal-heading: #F7F2F3;
+    --modal-label: #E0D4D8;
+    --modal-placeholder: #A89299;
+    --modal-input-hover: #C75C6C;
+    --modal-input-focus: #A61E3A;
+  }
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-feature-settings: "rlig" 1, "calt" 1;
+    transition: background-color 0.15s ease, color 0.15s ease;
+  }
+}
+
+/* Custom scrollbar for premium feel */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background-color: #CBD5E1;
+  border-radius: 9999px;
+}
+.dark ::-webkit-scrollbar-thumb {
+  background-color: #475569;
+}
+::-webkit-scrollbar-thumb:hover {
+  background-color: #94A3B8;
+}
+.dark ::-webkit-scrollbar-thumb:hover {
+  background-color: #64748B;
+}
+
+/* Sidebar Specific Gradients */
+.sidebar-gradient-light {
+  background: linear-gradient(180deg, #6B0F1A 0%, #4A0812 100%);
+}
+.sidebar-gradient-dark {
+  background: linear-gradient(180deg, #4A0812 0%, #2A040A 100%);
+}
